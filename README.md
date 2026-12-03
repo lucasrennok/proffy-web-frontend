@@ -6,6 +6,8 @@ Site do **Proffy**, uma plataforma para conectar alunos a professores: quem
 quer estudar encontra um professor pela matéria, dia e horário; quem quer dar
 aulas se cadastra com sua matéria, preço e horários disponíveis.
 
+> Projeto desenvolvido durante a **Next Level Week #2** da Rocketseat, para praticar desenvolvimento full stack.
+
 O Proffy é dividido em três repositórios que funcionam juntos:
 
 | Repositório                                                                     | O que é                          |
