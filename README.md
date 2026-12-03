@@ -1,62 +1,75 @@
-# Proffy Web Front-End
+# Proffy — Web (front-end)
 
-![proffy](/readme_imgs/proffy.PNG)
+![Proffy](readme_imgs/proffy.PNG)
 
-> lucasrennok
+Site do **Proffy**, uma plataforma para conectar alunos a professores: quem
+quer estudar encontra um professor pela matéria, dia e horário; quem quer dar
+aulas se cadastra com sua matéria, preço e horários disponíveis.
 
-## About this repository: *Proffy Web Front-End*
+O Proffy é dividido em três repositórios que funcionam juntos:
 
-This is the Front-End for the web version, to use you will have to start the server that is here: [proffy-api-backend](https://github.com/lucasrennok/proffy-api-backend).
+| Repositório                                                                     | O que é                          |
+| ------------------------------------------------------------------------------- | -------------------------------- |
+| [proffy-api-backend](https://github.com/lucasrennok/proffy-api-backend)         | API em Node.js + SQLite          |
+| **proffy-web-frontend** (este)                                                  | Site (React)                     |
+| [proffy-mobile-frontend](https://github.com/lucasrennok/proffy-mobile-frontend) | App mobile (React Native + Expo) |
 
-The server is an API that have the data from a SQLITE database.
+## Funcionalidades
 
-## Proffy
+### Estudar
 
-### Project: *Proffy*
-A plataform to find a good teacher to learn subjects or to be a teacher and teach other people.
+Na tela inicial, clique em **Estudar**:
 
-Proffy has two options: 
+![Estudar](readme_imgs/study.PNG)
 
-1. to study
-2. to be a teacher
+Escolha a matéria, o dia da semana e o horário e clique em **Buscar**. Os
+professores disponíveis aparecem com preço por hora e um botão para entrar em
+contato pelo WhatsApp.
 
-### > Want to Study?
-If you want to study click on the:
+![Filtros](readme_imgs/filters.PNG)
 
-![study](/readme_imgs/study.PNG)
+### Dar aulas
 
-#### What to do?
-Select the filters about what you want and press the green button.
+Na tela inicial, clique em **Dar aulas**:
 
-![filters](/readme_imgs/filters.PNG)
+![Dar aulas](readme_imgs/give_classes.PNG)
 
-### > Want to teach?
-If you want to teach click on the:
+Preencha seus dados (nome, foto, WhatsApp e biografia), a matéria, o custo da
+hora/aula e os horários disponíveis.
 
-![give_classes](/readme_imgs/give_classes.PNG)
+## Tecnologias
 
-#### What to do?
-You will have to sign-up at the site with your data and the subject which you will teach.
+- React + TypeScript
+- Vite
+- React Router
+- Axios
 
-### What I pretend to do
-- Sign-up and Sign-in
-- Front-end update
-- New teachers sign-up
-- Update the mobile version
+## Como rodar
 
-### Requirements
+Requisitos: **Node.js 26** (LTS) e a
+[API](https://github.com/lucasrennok/proffy-api-backend) rodando.
 
-1. npm or yarn
+```bash
+npm install
+cp .env.example .env   # VITE_API_URL=http://localhost:3333
+npm start              # http://localhost:3000
+```
 
-### To execute
-> npm start
+### Scripts
 
-or
+| Script              | O que faz                         |
+| ------------------- | --------------------------------- |
+| `npm start`         | Servidor de desenvolvimento       |
+| `npm run build`     | Build de produção na pasta `build` |
+| `npm run preview`   | Serve a build localmente          |
+| `npm run typecheck` | Verifica os tipos (TypeScript)    |
 
-> yarn start
+### Variáveis de ambiente (`.env`)
 
----
+| Variável       | Descrição   | Padrão                  |
+| -------------- | ----------- | ----------------------- |
+| `VITE_API_URL` | URL da API  | `http://localhost:3333` |
 
-**Obs.: there are a lot of packages to install from the imports if you don't have them already installed**
+## Licença
 
----
+[MIT](LICENSE)
